@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.secureinventory.controller.DashboardController">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="topbar">
+            <Label text="Secure Inventory" styleClass="nav-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Logout" onAction="#logout"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <Label fx:id="welcomeLabel" styleClass="title"/>
+            <Label fx:id="roleLabel" styleClass="subtitle"/>
+
+            <HBox alignment="CENTER" spacing="20">
+                <Button text="Manage Records" onAction="#goToRecords" styleClass="primary-button"/>
+                <Button text="Settings/Profile" onAction="#goToSettings" styleClass="secondary-button"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

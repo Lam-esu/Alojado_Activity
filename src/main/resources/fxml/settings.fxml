@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.secureinventory.controller.SettingsController">
+    <top>
+        <HBox spacing="10" alignment="CENTER_LEFT" styleClass="topbar">
+            <Label text="Settings / Profile" styleClass="nav-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Back to Dashboard" onAction="#backToDashboard"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="15" alignment="CENTER" styleClass="card">
+            <Label text="Profile Information" styleClass="title"/>
+            <Label fx:id="usernameLabel"/>
+            <Label fx:id="fullNameLabel"/>
+            <Label fx:id="roleLabel"/>
+            <Separator/>
+            <Label text="Security reminder: keep your .env file private and never commit secrets to GitHub." wrapText="true"/>
+        </VBox>
+    </center>
+</BorderPane>

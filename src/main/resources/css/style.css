@@ -1,0 +1,67 @@
+.root {
+    -fx-font-family: "Arial";
+    -fx-background-color: #f4f7fb;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-padding: 40;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 18, 0, 0, 6);
+}
+
+.page {
+    -fx-padding: 25;
+}
+
+.topbar {
+    -fx-padding: 15 25 15 25;
+    -fx-background-color: #1f2937;
+}
+
+.nav-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20;
+    -fx-font-weight: bold;
+}
+
+.title {
+    -fx-font-size: 26;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-font-size: 16;
+}
+
+.muted {
+    -fx-text-fill: #6b7280;
+}
+
+.button {
+    -fx-padding: 10 18 10 18;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.secondary-button {
+    -fx-background-color: #10b981;
+    -fx-text-fill: white;
+}
+
+.danger-button {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: white;
+}
+
+.text-field, .password-field {
+    -fx-padding: 10;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #d1d5db;
+}

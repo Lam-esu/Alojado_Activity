@@ -1,0 +1,8 @@
+target/
+.env
+*.log
+*.class
+.idea/
+.vscode/
+.DS_Store
+out/
